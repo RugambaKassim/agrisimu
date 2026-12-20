@@ -1,0 +1,97 @@
+// AgriSimu languages. t('English phrase') looks up a translation and falls back to English.
+export const LANGS = [
+  { code: 'en', label: 'English', dir: 'ltr' },
+  { code: 'fr', label: 'Français', dir: 'ltr' },
+  { code: 'ar', label: 'العربية', dir: 'rtl' },
+];
+
+export const DICT = {
+  fr: {
+    // Landing
+    'How It Works': 'Fonctionnement', 'Digital Twin': 'Jumeau numérique', 'Simulation': 'Simulation', 'Solutions': 'Solutions', 'About Us': 'À propos',
+    'Sign In': 'Connexion', 'Try Interactive Demo': 'Essayer la démo', 'Explore Digital Twin': 'Explorer le jumeau numérique',
+    'AGRICULTURAL DIGITAL INTELLIGENCE': 'INTELLIGENCE AGRICOLE NUMÉRIQUE',
+    'Explore irrigation decisions, understand potential risks and manage agricultural resources through a digital representation of your farm.':
+      'Explorez vos décisions d\'irrigation, comprenez les risques potentiels et gérez les ressources agricoles grâce à une représentation numérique de votre ferme.',
+    'Illustrative preview — not a recommendation': 'Aperçu indicatif — pas une recommandation',
+    'Adjust irrigation': 'Ajuster l\'irrigation', 'Daily water': 'Eau par jour', 'Weekly water': 'Eau par semaine', 'Weekly variable cost': 'Coût variable hebdomadaire', 'Water saved vs baseline': 'Eau économisée vs référence',
+    'The decision problem': 'Le problème de décision', 'How AgriSimu works': 'Comment AgriSimu fonctionne', 'Digital twin preview': 'Aperçu du jumeau numérique',
+    'What-if comparison': 'Comparaison de scénarios', 'Core product features': 'Fonctionnalités clés', 'Our first agricultural market': 'Notre premier marché agricole',
+    'Sustainability objectives': 'Objectifs de durabilité', 'About the team': 'L\'équipe', 'Request Pilot Participation': 'Demander à participer au pilote',
+    'Water scarcity, climate uncertainty and rising input costs make every irrigation decision harder. A wrong choice can cost water, energy and yield — and the effects appear weeks later.':
+      'La rareté de l\'eau, l\'incertitude climatique et la hausse des coûts rendent chaque décision d\'irrigation plus difficile. Un mauvais choix coûte eau, énergie et rendement — et les effets apparaissent des semaines plus tard.',
+    'Register your farm.': 'Enregistrez votre ferme.', 'Create your digital twin.': 'Créez votre jumeau numérique.', 'Simulate agricultural scenarios.': 'Simulez des scénarios agricoles.',
+    'Compare possible outcomes.': 'Comparez les résultats possibles.', 'Make informed decisions.': 'Prenez des décisions éclairées.',
+    'Run a simulation': 'Lancer une simulation', 'Run Simulation': 'Lancer la simulation', 'Save Scenario': 'Enregistrer le scénario', 'Compare Scenarios': 'Comparer les scénarios',
+    'Reset Parameters': 'Réinitialiser', 'Download Report': 'Télécharger le rapport', 'Request Agronomist Review': 'Demander une revue agronomique',
+    'Send request': 'Envoyer la demande', 'Full name': 'Nom complet', 'Role': 'Rôle', 'Region': 'Région', 'Farm area (ha)': 'Surface (ha)', 'Email': 'E-mail', 'Phone': 'Téléphone', 'Message': 'Message',
+    'Back to homepage': 'Retour à l\'accueil', 'Exit Demo': 'Quitter la démo', 'Switch Demo Role': 'Changer de rôle démo', 'Reset Demo Data': 'Réinitialiser la démo',
+    'Demo Access Centre': 'Centre d\'accès démo', 'Enter Farmer Dashboard': 'Entrer dans le tableau de bord agriculteur', 'Enter Agronomist Dashboard': 'Entrer dans le tableau de bord agronome', 'Enter Administrator Dashboard': 'Entrer dans le tableau de bord administrateur',
+    // Common
+    'Overview': 'Vue d\'ensemble', 'My Farms': 'Mes fermes', 'What-If Simulator': 'Simulateur', 'Irrigation Management': 'Gestion de l\'irrigation', 'Water Budget': 'Budget en eau',
+    'Weather and Climate': 'Météo et climat', 'Resource Costs': 'Coûts des ressources', 'Crop Monitoring': 'Suivi des cultures', 'Risk Analysis': 'Analyse des risques',
+    'Simulation History': 'Historique des simulations', 'Reports': 'Rapports', 'Agronomist Support': 'Support agronomique', 'Notifications': 'Notifications', 'Settings': 'Paramètres', 'Profile': 'Profil',
+    'Assigned Farms': 'Fermes assignées', 'Farm Monitoring': 'Suivi des fermes', 'Simulation Review': 'Revue des simulations', 'Crop Observations': 'Observations culturales',
+    'Agronomic Parameters': 'Paramètres agronomiques', 'Water Demand Models': 'Modèles de demande en eau', 'Risk Flags': 'Alertes de risque', 'Farmer Recommendations': 'Recommandations aux agriculteurs', 'Validation Reports': 'Rapports de validation',
+    'Dashboard': 'Tableau de bord', 'Platform Analytics': 'Analytique plateforme', 'Registered Farms': 'Fermes enregistrées', 'Farmers': 'Agriculteurs', 'Greenhouses': 'Serres', 'Agricultural Regions': 'Régions agricoles', 'Crop Database': 'Base de cultures', 'Cooperatives': 'Coopératives',
+    'Model Configuration': 'Configuration du modèle', 'Model Versions': 'Versions du modèle', 'Data Quality': 'Qualité des données', 'Validation Records': 'Registres de validation',
+    'Farm Managers': 'Responsables de ferme', 'Agronomists': 'Agronomes', 'Administrators': 'Administrateurs', 'Roles and Permissions': 'Rôles et permissions',
+    'Pilot Applications': 'Candidatures pilote', 'Subscription Plans': 'Offres d\'abonnement', 'Customer Feedback': 'Retours clients', 'Support Requests': 'Demandes de support',
+    'Risk Alerts': 'Alertes de risque', 'Anomalies': 'Anomalies', 'Audit Logs': 'Journaux d\'audit', 'System Reports': 'Rapports système',
+    'Weather Integrations': 'Intégrations météo', 'Sensor Integrations': 'Intégrations capteurs', 'Language Settings': 'Langue', 'Demo Management': 'Gestion de la démo', 'Platform Settings': 'Paramètres plateforme',
+    'Save': 'Enregistrer', 'Cancel': 'Annuler', 'Close': 'Fermer', 'Search': 'Rechercher', 'Download PDF': 'Télécharger PDF', 'Download CSV': 'Télécharger CSV', 'View': 'Voir', 'Open': 'Ouvrir', 'Back': 'Retour',
+    'Status': 'Statut', 'Actions': 'Actions', 'Date': 'Date', 'Farm': 'Ferme', 'Crop': 'Culture', 'Area': 'Surface', 'Delete': 'Supprimer', 'Add': 'Ajouter', 'Submit': 'Envoyer', 'Reset': 'Réinitialiser',
+    'Measured': 'Mesuré', 'Estimated': 'Estimé', 'Simulated': 'Simulé', 'Entered': 'Saisi manuellement', 'How was this calculated?': 'Comment ce résultat est-il calculé ?',
+    'Agronomic validation required.': 'Validation agronomique requise.', 'Demo data': 'Données de démo', 'Synthetic demonstration data': 'Données de démonstration synthétiques',
+    'Sign out': 'Se déconnecter', 'Language': 'Langue', 'Today': 'Aujourd\'hui', 'Baseline': 'Référence', 'Scenario': 'Scénario', 'Saved': 'Enregistré', 'Pending Review': 'En attente de revue',
+    'Under Review': 'En cours de revue', 'Reviewed': 'Revu', 'Rejected': 'Rejeté', 'Validated for Specified Conditions': 'Validé pour les conditions spécifiées', 'Additional Information Required': 'Informations complémentaires requises',
+    'Digital twin responds to the simulated scenario': 'Le jumeau numérique réagit au scénario simulé',
+    'Potential water savings': 'Économies d\'eau potentielles', 'Total water': 'Eau totale', 'Estimated crop water demand': 'Demande en eau estimée', 'Total variable operating cost': 'Coût variable total',
+    'Normal Farm View': 'Vue normale', 'Water Distribution': 'Distribution de l\'eau', 'Soil Moisture': 'Humidité du sol', 'Temperature Distribution': 'Température', 'Irrigation Status': 'État de l\'irrigation', 'Resource Stress': 'Stress des ressources',
+    'Show Sensors': 'Afficher capteurs', 'Hide Sensors': 'Masquer capteurs', 'Reset View': 'Réinitialiser la vue', 'Run Scenario': 'Lancer scénario',
+  },
+  ar: {
+    'How It Works': 'كيف يعمل', 'Digital Twin': 'التوأم الرقمي', 'Simulation': 'المحاكاة', 'Solutions': 'الحلول', 'About Us': 'من نحن',
+    'Sign In': 'تسجيل الدخول', 'Try Interactive Demo': 'جرّب العرض التفاعلي', 'Explore Digital Twin': 'استكشف التوأم الرقمي',
+    'AGRICULTURAL DIGITAL INTELLIGENCE': 'الذكاء الزراعي الرقمي',
+    'Explore irrigation decisions, understand potential risks and manage agricultural resources through a digital representation of your farm.':
+      'استكشف قرارات الري، وافهم المخاطر المحتملة، وأدر الموارد الزراعية عبر تمثيل رقمي لمزرعتك.',
+    'Illustrative preview — not a recommendation': 'عرض توضيحي — ليس توصية',
+    'Adjust irrigation': 'اضبط الري', 'Daily water': 'الماء اليومي', 'Weekly water': 'الماء الأسبوعي', 'Weekly variable cost': 'التكلفة الأسبوعية المتغيرة', 'Water saved vs baseline': 'الماء الموفر مقارنة بالمرجع',
+    'The decision problem': 'مشكلة القرار', 'How AgriSimu works': 'كيف تعمل AgriSimu', 'Digital twin preview': 'معاينة التوأم الرقمي',
+    'What-if comparison': 'مقارنة السيناريوهات', 'Core product features': 'أهم الميزات', 'Our first agricultural market': 'سوقنا الزراعي الأول',
+    'Sustainability objectives': 'أهداف الاستدامة', 'About the team': 'الفريق', 'Request Pilot Participation': 'طلب المشاركة في البرنامج التجريبي',
+    'Register your farm.': 'سجّل مزرعتك.', 'Create your digital twin.': 'أنشئ توأمك الرقمي.', 'Simulate agricultural scenarios.': 'حاكِ السيناريوهات الزراعية.',
+    'Compare possible outcomes.': 'قارن النتائج المحتملة.', 'Make informed decisions.': 'اتخذ قرارات مدروسة.',
+    'Run a simulation': 'تشغيل محاكاة', 'Run Simulation': 'تشغيل المحاكاة', 'Save Scenario': 'حفظ السيناريو', 'Compare Scenarios': 'مقارنة السيناريوهات',
+    'Reset Parameters': 'إعادة التعيين', 'Download Report': 'تنزيل التقرير', 'Request Agronomist Review': 'طلب مراجعة مهندس زراعي',
+    'Send request': 'إرسال الطلب', 'Full name': 'الاسم الكامل', 'Role': 'الدور', 'Region': 'الجهة', 'Farm area (ha)': 'المساحة (هكتار)', 'Email': 'البريد الإلكتروني', 'Phone': 'الهاتف', 'Message': 'الرسالة',
+    'Back to homepage': 'العودة للرئيسية', 'Exit Demo': 'الخروج من العرض', 'Switch Demo Role': 'تغيير دور العرض', 'Reset Demo Data': 'إعادة تعيين بيانات العرض',
+    'Demo Access Centre': 'مركز الدخول التجريبي', 'Enter Farmer Dashboard': 'دخول لوحة الفلاح', 'Enter Agronomist Dashboard': 'دخول لوحة المهندس الزراعي', 'Enter Administrator Dashboard': 'دخول لوحة المدير',
+    'Overview': 'نظرة عامة', 'My Farms': 'مزارعي', 'Digital Twin': 'التوأم الرقمي', 'What-If Simulator': 'محاكي السيناريوهات', 'Irrigation Management': 'إدارة الري', 'Water Budget': 'ميزانية المياه',
+    'Weather and Climate': 'الطقس والمناخ', 'Resource Costs': 'تكاليف الموارد', 'Crop Monitoring': 'متابعة المحصول', 'Risk Analysis': 'تحليل المخاطر',
+    'Simulation History': 'سجل المحاكاة', 'Reports': 'التقارير', 'Agronomist Support': 'الدعم الزراعي', 'Notifications': 'الإشعارات', 'Settings': 'الإعدادات', 'Profile': 'الملف الشخصي',
+    'Assigned Farms': 'المزارع الموكلة', 'Farm Monitoring': 'متابعة المزارع', 'Simulation Review': 'مراجعة المحاكاة', 'Crop Observations': 'ملاحظات المحصول',
+    'Agronomic Parameters': 'المعايير الزراعية', 'Water Demand Models': 'نماذج الطلب على الماء', 'Risk Flags': 'تنبيهات المخاطر', 'Farmer Recommendations': 'توصيات للفلاحين', 'Validation Reports': 'تقارير التحقق',
+    'Dashboard': 'لوحة التحكم', 'Platform Analytics': 'تحليلات المنصة', 'Registered Farms': 'المزارع المسجلة', 'Farmers': 'الفلاحون', 'Greenhouses': 'البيوت البلاستيكية', 'Agricultural Regions': 'المناطق الزراعية', 'Crop Database': 'قاعدة المحاصيل', 'Cooperatives': 'التعاونيات',
+    'Model Configuration': 'إعدادات النموذج', 'Model Versions': 'إصدارات النموذج', 'Data Quality': 'جودة البيانات', 'Validation Records': 'سجلات التحقق',
+    'Farm Managers': 'مسؤولو المزارع', 'Agronomists': 'المهندسون الزراعيون', 'Administrators': 'المديرون', 'Roles and Permissions': 'الأدوار والصلاحيات',
+    'Pilot Applications': 'طلبات البرنامج التجريبي', 'Subscription Plans': 'خطط الاشتراك', 'Customer Feedback': 'آراء المستخدمين', 'Support Requests': 'طلبات الدعم',
+    'Risk Alerts': 'تنبيهات المخاطر', 'Anomalies': 'الحالات الشاذة', 'Audit Logs': 'سجلات التدقيق', 'System Reports': 'تقارير النظام',
+    'Weather Integrations': 'تكامل الطقس', 'Sensor Integrations': 'تكامل الحساسات', 'Language Settings': 'إعدادات اللغة', 'Demo Management': 'إدارة العرض', 'Platform Settings': 'إعدادات المنصة',
+    'Save': 'حفظ', 'Cancel': 'إلغاء', 'Close': 'إغلاق', 'Search': 'بحث', 'Download PDF': 'تنزيل PDF', 'Download CSV': 'تنزيل CSV', 'View': 'عرض', 'Open': 'فتح', 'Back': 'رجوع',
+    'Status': 'الحالة', 'Actions': 'الإجراءات', 'Date': 'التاريخ', 'Farm': 'المزرعة', 'Crop': 'المحصول', 'Area': 'المساحة', 'Delete': 'حذف', 'Add': 'إضافة', 'Submit': 'إرسال', 'Reset': 'إعادة تعيين',
+    'Measured': 'مقاس', 'Estimated': 'تقديري', 'Simulated': 'محاكى', 'Entered': 'مدخل يدوياً', 'How was this calculated?': 'كيف تم حساب هذا؟',
+    'Agronomic validation required.': 'مطلوب تحقق زراعي.', 'Demo data': 'بيانات تجريبية', 'Synthetic demonstration data': 'بيانات تجريبية اصطناعية',
+    'Sign out': 'تسجيل الخروج', 'Language': 'اللغة', 'Today': 'اليوم', 'Baseline': 'المرجع', 'Scenario': 'السيناريو', 'Saved': 'محفوظ', 'Pending Review': 'بانتظار المراجعة',
+    'Under Review': 'قيد المراجعة', 'Reviewed': 'تمت المراجعة', 'Rejected': 'مرفوض', 'Validated for Specified Conditions': 'مصادق عليه لشروط محددة', 'Additional Information Required': 'مطلوب معلومات إضافية',
+    'Potential water savings': 'توفير الماء المحتمل', 'Total water': 'إجمالي الماء', 'Estimated crop water demand': 'احتياج المحصول التقديري للماء', 'Total variable operating cost': 'إجمالي التكلفة المتغيرة',
+    'Normal Farm View': 'عرض المزرعة العادي', 'Water Distribution': 'توزيع الماء', 'Soil Moisture': 'رطوبة التربة', 'Temperature Distribution': 'توزيع الحرارة', 'Irrigation Status': 'حالة الري', 'Resource Stress': 'إجهاد الموارد',
+    'Show Sensors': 'إظهار الحساسات', 'Hide Sensors': 'إخفاء الحساسات', 'Reset View': 'إعادة ضبط العرض', 'Run Scenario': 'تشغيل السيناريو',
+  },
+};
+
+export function translate(lang, key) {
+  if (lang === 'en') return key;
+  return (DICT[lang] && DICT[lang][key]) || key;
+}
